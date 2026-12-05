@@ -1,0 +1,1333 @@
+
+/* =========================================
+   CYBERSAFE HUB
+   PROFESSIONAL CYBERSECURITY WEBSITE
+========================================= */
+
+
+/* COLOUR VARIABLES */
+
+:root {
+
+    --background: #07111f;
+
+    --surface: #101f35;
+
+    --surface-light: #162b46;
+
+    --primary: #168cff;
+
+    --cyan: #38d9ff;
+
+    --white: #ffffff;
+
+    --muted: #b4c4d8;
+
+}
+
+
+/* GENERAL SETTINGS */
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+
+html {
+
+    scroll-behavior: smooth;
+
+}
+
+
+body {
+
+    font-family: 'Segoe UI', Arial, sans-serif;
+
+    background: var(--background);
+
+    color: var(--white);
+
+    line-height: 1.7;
+
+}
+
+
+a {
+
+    text-decoration: none;
+
+}
+
+
+/* =========================================
+   NAVIGATION BAR
+========================================= */
+
+header {
+
+    background: rgba(7, 17, 31, 0.96);
+
+    border-bottom: 1px solid rgba(56, 217, 255, 0.15);
+
+    position: relative;
+
+    z-index: 10;
+
+}
+
+
+.navbar {
+
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding: 20px 30px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+}
+
+
+.logo {
+
+    color: var(--white);
+
+    font-size: 27px;
+
+    font-weight: 800;
+
+    letter-spacing: 1px;
+
+}
+
+
+.logo span {
+
+    color: var(--cyan);
+
+}
+
+
+.nav-links {
+
+    display: flex;
+
+    gap: 32px;
+
+    list-style: none;
+
+}
+
+
+.nav-links a {
+
+    color: var(--muted);
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+
+}
+
+
+.nav-links a:hover {
+
+    color: var(--cyan);
+
+}
+
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.hero {
+
+    min-height: 550px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 90px 20px;
+
+    background:
+
+        radial-gradient(
+            ellipse at 50% 50%,
+            rgba(0, 117, 255, 0.24),
+            transparent 65%
+        ),
+
+        linear-gradient(
+            135deg,
+            #07111f,
+            #102b4c,
+            #07111f
+        );
+
+}
+
+
+/* GLOWING BACKGROUND */
+
+.hero::before,
+.hero::after {
+
+    content: "";
+
+    position: absolute;
+
+    border-radius: 50%;
+
+    filter: blur(70px);
+
+    pointer-events: none;
+
+}
+
+
+.hero::before {
+
+    width: 220px;
+
+    height: 220px;
+
+    background: rgba(0, 140, 255, 0.18);
+
+    top: 10%;
+
+    left: 5%;
+
+}
+
+
+.hero::after {
+
+    width: 250px;
+
+    height: 250px;
+
+    background: rgba(0, 220, 255, 0.12);
+
+    bottom: 0;
+
+    right: 5%;
+
+}
+
+
+.hero-content {
+
+    max-width: 850px;
+
+    position: relative;
+
+    z-index: 1;
+
+}
+
+
+.hero-tag {
+
+    color: var(--cyan);
+
+    font-size: 13px;
+
+    font-weight: 800;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 25px;
+
+}
+
+
+.hero h1 {
+
+    font-size: clamp(40px, 6vw, 68px);
+
+    line-height: 1.15;
+
+    font-weight: 800;
+
+    margin-bottom: 25px;
+
+}
+
+
+.hero h1 span {
+
+    display: block;
+
+    color: var(--cyan);
+
+}
+
+
+.hero-content > p:not(.hero-tag) {
+
+    color: var(--muted);
+
+    font-size: 18px;
+
+    max-width: 680px;
+
+    margin: 0 auto 35px;
+
+}
+
+
+/* =========================================
+   BUTTON DESIGN
+========================================= */
+
+.btn {
+
+    display: inline-block;
+
+    padding: 15px 32px;
+
+    color: #061323;
+
+    background: linear-gradient(
+        90deg,
+        #168cff,
+        #38d9ff
+    );
+
+    border-radius: 8px;
+
+    font-weight: 800;
+
+    font-size: 15px;
+
+    box-shadow: 0 0 25px rgba(22, 140, 255, 0.3);
+
+    transition: 0.3s ease;
+
+}
+
+
+.btn:hover {
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 0 35px rgba(56, 217, 255, 0.5);
+
+}
+
+
+/* =========================================
+   INTRODUCTION SECTION
+========================================= */
+
+.intro {
+
+    background: var(--background);
+
+    padding: 80px 20px;
+
+    text-align: center;
+
+}
+
+
+.section-content {
+
+    max-width: 850px;
+
+    margin: auto;
+
+}
+
+
+.intro h2 {
+
+    color: var(--cyan);
+
+    font-size: 34px;
+
+    margin-bottom: 20px;
+
+}
+
+
+.intro p {
+
+    max-width: 750px;
+
+    margin: auto;
+
+    color: var(--muted);
+
+    font-size: 17px;
+
+}
+
+
+/* =========================================
+   EXPLORE CYBERSECURITY
+========================================= */
+
+.topics {
+
+    padding: 80px 20px;
+
+    text-align: center;
+
+    background: #0b192b;
+
+}
+
+
+.topics h2,
+.threats h2 {
+
+    font-size: 34px;
+
+    color: var(--cyan);
+
+    margin-bottom: 40px;
+
+}
+
+
+.section-description {
+
+    color: var(--muted);
+
+    margin-top: -20px;
+
+    margin-bottom: 40px;
+
+}
+
+
+.topic-grid {
+
+    max-width: 1100px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+
+}
+
+
+.topic-card {
+
+    background: linear-gradient(
+        145deg,
+        #162b46,
+        #0d1c30
+    );
+
+    border: 1px solid rgba(56, 217, 255, 0.16);
+
+    border-radius: 15px;
+
+    padding: 35px 25px;
+
+    transition: 0.35s ease;
+
+}
+
+
+.topic-card:hover {
+
+    transform: translateY(-10px);
+
+    border-color: var(--cyan);
+
+    box-shadow: 0 10px 35px rgba(0, 140, 255, 0.15);
+
+}
+
+
+.card-icon {
+
+    font-size: 48px;
+
+    margin-bottom: 20px;
+
+}
+
+
+.topic-card h3 {
+
+    color: var(--white);
+
+    font-size: 21px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.topic-card p {
+
+    color: var(--muted);
+
+    margin-bottom: 22px;
+
+}
+
+
+.topic-card a {
+
+    color: var(--cyan);
+
+    font-weight: 700;
+
+}
+
+
+.topic-card a:hover {
+
+    color: var(--white);
+
+}
+
+
+/* =========================================
+   CYBERSAFE FEATURES
+========================================= */
+
+.features {
+
+    background: #0d1c30;
+
+    padding: 55px 20px;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+
+    text-align: center;
+
+}
+
+
+.feature h3 {
+
+    color: var(--cyan);
+
+    font-size: 32px;
+
+    margin-bottom: 10px;
+
+}
+
+
+.feature p {
+
+    color: var(--muted);
+
+    font-weight: 600;
+
+}
+
+
+/* =========================================
+   COMMON CYBER THREATS
+========================================= */
+
+.threats {
+
+    padding: 80px 20px;
+
+    text-align: center;
+
+    background: var(--background);
+
+}
+
+
+.threat-container {
+
+    max-width: 1100px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+
+}
+
+
+.threat-card {
+
+    background: var(--surface);
+
+    border: 1px solid rgba(56, 217, 255, 0.15);
+
+    padding: 35px 25px;
+
+    border-radius: 15px;
+
+    transition: 0.35s ease;
+
+}
+
+
+.threat-card:hover {
+
+    transform: translateY(-10px);
+
+    border-color: var(--primary);
+
+    box-shadow: 0 10px 35px rgba(22, 140, 255, 0.18);
+
+}
+
+
+.threat-icon {
+
+    font-size: 48px;
+
+    margin-bottom: 18px;
+
+}
+
+
+.threat-card h3 {
+
+    color: var(--cyan);
+
+    margin-bottom: 15px;
+
+    font-size: 21px;
+
+}
+
+
+.threat-card p {
+
+    color: var(--muted);
+
+    line-height: 1.8;
+
+}
+
+
+/* =========================================
+   CALL TO ACTION
+========================================= */
+
+.cta {
+
+    text-align: center;
+
+    padding: 80px 20px;
+
+    background: linear-gradient(
+        135deg,
+        #102b4c,
+        #07111f
+    );
+
+}
+
+
+.cta h2 {
+
+    color: var(--cyan);
+
+    font-size: 32px;
+
+    margin-bottom: 20px;
+
+}
+
+
+.cta p {
+
+    color: var(--muted);
+
+    margin-bottom: 30px;
+
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+
+    background: #050c17;
+
+    text-align: center;
+
+    padding: 40px 20px;
+
+    border-top: 1px solid rgba(56, 217, 255, 0.15);
+
+}
+
+
+footer h3 {
+
+    color: var(--cyan);
+
+    font-size: 25px;
+
+    margin-bottom: 10px;
+
+}
+
+
+footer p {
+
+    color: var(--muted);
+
+    margin: 6px 0;
+
+}
+
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+a:focus-visible {
+
+    outline: 3px solid var(--cyan);
+
+    outline-offset: 5px;
+
+}
+
+
+/* =========================================
+   TABLET RESPONSIVENESS
+========================================= */
+
+@media screen and (max-width: 900px) {
+
+    .topic-grid,
+    .threat-container {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+========================================= */
+
+@media screen and (max-width: 600px) {
+
+    .navbar {
+
+        flex-direction: column;
+
+        gap: 18px;
+
+        padding: 20px 15px;
+
+    }
+
+
+    .nav-links {
+
+        justify-content: center;
+
+        flex-wrap: wrap;
+
+        gap: 18px;
+
+    }
+
+
+    .nav-links a {
+
+        font-size: 14px;
+
+    }
+
+
+    .hero {
+
+        min-height: 450px;
+
+        padding: 65px 20px;
+
+    }
+
+
+    .hero h1 {
+
+        font-size: 39px;
+
+    }
+
+
+    .hero-content > p:not(.hero-tag) {
+
+        font-size: 16px;
+
+    }
+
+
+    .intro,
+    .topics,
+    .threats,
+    .cta {
+
+        padding: 55px 18px;
+
+    }
+
+
+    .intro h2,
+    .topics h2,
+    .threats h2,
+    .cta h2 {
+
+        font-size: 28px;
+
+    }
+
+
+    .topic-grid,
+    .threat-container {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .features {
+
+        grid-template-columns: 1fr;
+
+        padding: 40px 20px;
+
+    }
+
+
+    .topic-card,
+    .threat-card {
+
+        padding: 30px 20px;
+
+    }
+
+
+    .btn {
+
+        padding: 13px 22px;
+
+    }
+
+}
+
+
+/* =========================================
+   REDUCED MOTION ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+
+        scroll-behavior: auto;
+
+    }
+
+    *,
+    *::before,
+    *::after {
+
+        transition-duration: 0.01ms !important;
+
+        animation-duration: 0.01ms !important;
+
+    }
+
+}
+/* FOOTER SOCIAL MEDIA */
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 22px;
+    margin: 25px 0;
+}
+
+.social-links a {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: #38d9ff;
+    background: #101f35;
+
+    border: 1px solid rgba(56, 217, 255, 0.3);
+    border-radius: 50%;
+
+    font-size: 20px;
+    text-decoration: none;
+
+    transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+    color: #07111f;
+    background: #38d9ff;
+
+    transform: translateY(-6px);
+
+    box-shadow: 0 0 20px rgba(56, 217, 255, 0.5);
+}
+
+.copyright {
+    font-size: 14px;
+    color: #b4c4d8;
+    margin-top: 15px;
+}
+
+/* MOBILE SOCIAL MEDIA */
+
+@media (max-width: 600px) {
+    .social-links {
+        gap: 18px;
+    }
+
+    .social-links a {
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
+    }
+}
+
+/* =====================================
+   CYBER THREATS PAGE
+===================================== */
+
+.threats-hero {
+    min-height: 420px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 80px 20px;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(22, 140, 255, 0.2),
+            transparent 70%
+        ),
+        linear-gradient(135deg, #07111f, #102b4c);
+}
+
+.threat-section {
+    padding: 80px 20px;
+    background: var(--background);
+}
+
+.section-heading {
+    max-width: 800px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.section-heading h2 {
+    color: var(--cyan);
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.section-heading p {
+    color: var(--muted);
+}
+
+.threat-section .topic-grid {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.topic-card h4 {
+    color: var(--cyan);
+    margin: 20px 0 10px;
+}
+
+.topic-card ul {
+    padding-left: 22px;
+    color: var(--muted);
+    text-align: left;
+}
+
+.topic-card li {
+    margin-bottom: 8px;
+}
+
+.awareness-section {
+    padding: 80px 20px;
+    text-align: center;
+
+    background: linear-gradient(
+        135deg,
+        #102b4c,
+        #07111f
+    );
+}
+
+.awareness-section h2 {
+    color: var(--cyan);
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+.awareness-section p {
+    color: var(--muted);
+    max-width: 700px;
+    margin: 0 auto 30px;
+}
+
+/* THREAT CARD HOVER */
+
+.threat-section .topic-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--cyan);
+    box-shadow: 0 10px 30px rgba(22, 140, 255, 0.2);
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media screen and (max-width: 600px) {
+
+    .threats-hero {
+        min-height: 350px;
+        padding: 60px 18px;
+    }
+
+    .threat-section {
+        padding: 55px 18px;
+    }
+
+    .section-heading h2,
+    .awareness-section h2 {
+        font-size: 27px;
+    }
+
+    .awareness-section {
+        padding: 55px 18px;
+    }
+}
+
+/* =====================================
+   PROTECTION PAGE
+===================================== */
+
+.protection-hero {
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 80px 20px;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(22, 140, 255, 0.2),
+            transparent 70%
+        ),
+        linear-gradient(135deg, #07111f, #102b4c);
+}
+
+.protection-section {
+    padding: 80px 20px;
+    background: var(--background);
+}
+
+.protection-section .section-heading {
+    max-width: 800px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.protection-section .section-heading h2 {
+    color: var(--cyan);
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.protection-section .section-heading p {
+    color: var(--muted);
+}
+
+.protection-section .topic-grid {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.protection-section .topic-card h3 {
+    color: var(--cyan);
+}
+
+.protection-section .topic-card h4 {
+    color: var(--cyan);
+    margin: 20px 0 10px;
+}
+
+.protection-section .topic-card ul {
+    padding-left: 22px;
+    color: var(--muted);
+    text-align: left;
+}
+
+.protection-section .topic-card li {
+    margin-bottom: 8px;
+}
+
+.protection-section .topic-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--cyan);
+    box-shadow: 0 10px 30px rgba(22, 140, 255, 0.2);
+}
+
+/* AWARENESS SECTION */
+
+.protection-awareness {
+    padding: 80px 20px;
+    text-align: center;
+
+    background: linear-gradient(
+        135deg,
+        #102b4c,
+        #07111f
+    );
+}
+
+.protection-awareness h2 {
+    color: var(--cyan);
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+.protection-awareness p {
+    color: var(--muted);
+    max-width: 700px;
+    margin: 0 auto 30px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media screen and (max-width: 600px) {
+
+    .protection-hero {
+        min-height: 350px;
+        padding: 60px 18px;
+    }
+
+    .protection-section {
+        padding: 55px 18px;
+    }
+
+    .protection-section .section-heading h2,
+    .protection-awareness h2 {
+        font-size: 27px;
+    }
+
+    .protection-awareness {
+        padding: 55px 18px;
+    }
+
+}
+
+/* =====================================
+   CYBERSAFE QUIZ
+===================================== */
+
+.quiz-container {
+    max-width: 850px;
+    margin: 60px auto;
+    padding: 40px 25px;
+    text-align: center;
+    background: var(--surface);
+    border: 1px solid rgba(56, 217, 255, 0.2);
+    border-radius: 15px;
+}
+
+.quiz-container h1 {
+    color: var(--cyan);
+    margin-bottom: 15px;
+}
+
+.quiz-container > p {
+    color: var(--muted);
+    margin-bottom: 30px;
+}
+
+#question {
+    color: var(--white);
+    margin-bottom: 25px;
+}
+
+#answer-buttons {
+    display: grid;
+    gap: 15px;
+}
+
+.answer-btn {
+    padding: 15px;
+    border: 1px solid var(--cyan);
+    border-radius: 8px;
+    background: var(--surface-light);
+    color: var(--white);
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.answer-btn:hover:not(:disabled) {
+    background: var(--primary);
+    transform: translateY(-3px);
+}
+
+.answer-btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+#feedback {
+    margin: 25px 0;
+    font-weight: bold;
+}
+
+#next-btn {
+    display: none;
+    border: none;
+    cursor: pointer;
+}
+
+#score {
+    color: var(--cyan);
+    margin-top: 25px;
+}
+
+@media (max-width: 600px) {
+    .quiz-container {
+        margin: 30px 15px;
+        padding: 25px 15px;
+    }
+}
+
+.progress-container {
+    width: 100%;
+    height: 12px;
+    background: #263b55;
+    border-radius: 10px;
+    margin: 20px 0;
+    overflow: hidden;
+}
+
+#progress-bar {
+    width: 20%;
+    height: 100%;
+    background: linear-gradient(90deg, #168cff, #38d9ff);
+    border-radius: 10px;
+    transition: width 0.4s ease;
+}
+
+#progress-text {
+    color: #38d9ff;
+    margin-bottom: 20px;
+}
+
+#restart-btn {
+    display: none;
+    margin: 15px auto;
+    background: #168cff;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#restart-btn:hover {
+    background: #38d9ff;
+    color: #07111f;
+}
+
+.project-preview {
+    padding: 70px 20px;
+    text-align: center;
+    background: var(--background);
+}
+
+.project-preview .section-heading {
+    margin-bottom: 35px;
+}
+
+.project-preview .section-heading h2 {
+    color: var(--cyan);
+    font-size: 32px;
+}
+
+.project-preview .section-heading p {
+    color: var(--muted);
+}
+
+.preview-image {
+    display: block;
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+    border-radius: 15px;
+    border: 2px solid var(--cyan);
+    box-shadow: 0 0 25px rgba(22, 140, 255, 0.25);
+}
+
+@media (max-width: 600px) {
+    .project-preview {
+        padding: 45px 15px;
+    }
+
+    .project-preview .section-heading h2 {
+        font-size: 25px;
+    }
+}
